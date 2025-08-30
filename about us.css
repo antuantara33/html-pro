@@ -1,0 +1,382 @@
+
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    font-family: "Roboto Condensed", serif;
+}
+a{
+    text-decoration: none;
+    display: inline-block;
+}
+ul{
+    list-style: none;
+}
+/* nav part start */
+nav{
+    height:80px ;
+    background-color: black;
+}
+.container{
+    width: 1200px;
+    margin: 0 auto;
+}
+.nav_main{
+    display: flex;
+    height: 80px;
+    align-items: center;
+}
+.nav_logo{
+    width: 20%;
+}
+.nav_menu{
+    width: 60%;
+}
+.nav_menu ul{
+    display: flex;
+}
+.nav_menu ul li a{
+    padding: 30px 24px;
+    font-size: 16px;
+    font-weight: normal;
+    color: rgba(255, 255, 255, 0.900);
+    text-transform: uppercase;
+}
+.btn{
+    width: 20%;
+    text-align: end;
+}
+.btn .nav_btn{
+    padding: 20px 48px;
+    background-color: #FFD2A4;
+    border-radius: 12px;
+    text-align: center;
+}
+.btn .nav_btn a{
+    font-size: 16px;
+    font-weight: normal;
+    color: #1C1D28;
+    text-transform: uppercase;
+}
+/* nav part end */
+
+/* banner part start */
+#banner{
+    background: url(../ass12/img/about_banner.png) no-repeat center/ cover;
+}
+.banner_main{
+    padding: 160px 0;
+
+}
+.banner_main h3{
+    font-size: 16px;
+    font-weight: bold;
+    padding-bottom: 16px;
+    text-transform: uppercase;
+    color: #161722;
+}
+.banner_main h2{
+    font-size: 48px;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: #161722;
+}
+/* banner part end */
+
+/* welllcome part start */
+#wellcome{
+    padding: 128px 0;
+}
+.well_head{
+    text-align: center;
+}
+.well_head h3{
+    font-size: 16px;
+    font-weight: normal;
+    color: #161722;
+    padding-bottom: 16px;
+    text-transform: uppercase;
+}
+.well_head h2{
+    font-size: 48px;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: #161722;
+    padding-bottom: 32px;
+}
+.well_head p{
+    font-size: 16px;
+    font-weight: normal;
+    color: #161722;
+    padding: 0 150px 48px 150px;
+}
+.well_imgs{
+    display: flex;
+    justify-content: space-between;
+}
+.well_imgs .img1{
+    width: 29%;
+}
+
+.well_imgs .img2{
+    width: 39%;
+}
+
+.well_imgs .img3{
+    width: 28%;
+}
+.well_imgs img{
+    width: 100%;
+}
+.img1, .img3{
+    padding-top: 64px;
+}
+.well_text{
+    padding-top: 64px;
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+}
+.text_body{
+    width: 36%;
+}
+.text_item h3{
+    font-size: 16px;
+    font-weight: normal;
+    color: #161722;
+    padding-bottom: 16px;
+    text-transform: uppercase;
+}
+.text_item h2{
+    font-size: 32px;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: #161722;
+    padding-bottom: 16px;
+}
+.text_item p{
+    font-size: 16px;
+    font-weight: normal;
+    color: rgba(22, 23, 34, 0.782);
+}
+/* welllcome part end */
+
+/* benefit part start */
+#benefit{
+    padding-bottom: 128px;
+}
+.bene_head{
+    text-align: center;
+}
+.bene_head h3{
+    font-size: 16px;
+    font-weight: normal;
+    color: #161722;
+    padding-bottom: 16px;
+    text-transform: uppercase;
+}
+.bene_head h2{
+    font-size: 48px;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: #161722;
+    padding: 0 300px 16px 300px;
+}
+.bene_body{
+    padding: 48px 0;
+} 
+.body_item{
+    display: flex;
+    justify-content: space-between;
+    
+    align-items: center;
+}
+.bene_body .body_text{
+    width: 49%;
+}
+.bene_body .body_text h3{
+    font-size: 32px;
+    font-weight: bold;
+    color: #161722;
+    padding-bottom: 16px;
+    text-transform: uppercase;
+}
+.bene_body .body_text p{
+    font-size: 16px;
+    font-weight: normal;
+    color: rgba(22, 23, 34, 0.782);
+}
+.bene_body .body_img{
+    width: 49%;
+}
+.bene_body .body_img img{
+    width: 100%;
+}
+/* benefit part end */
+
+/* team part start */
+#team{
+    padding-top: 80px;
+    padding-bottom: 128px;
+}
+.team_head{
+    text-align: center;
+}
+.team_head h3{
+    font-size: 16px;
+    font-weight: normal;
+    color: #161722;
+    padding-bottom: 16px;
+    text-transform: uppercase;
+}
+.team_head h2{
+    font-size: 48px;
+    font-weight: bold;
+    color: #161722;
+    padding-bottom: 64px;
+    text-transform: uppercase;
+}
+.team_main{
+    display: flex;
+    justify-content: space-between;
+    gap: 24px;
+}
+.team_body{
+    width: 22%;
+    background-color: #F5F2F0;
+    padding:48px 48px;
+}
+.team_item{
+    text-align: center;
+
+}
+.team_item h3{
+    width: 230px;
+    font-size: 24px;
+    font-weight: bold;
+    color: #161722;
+    padding-top: 26px;
+    padding-bottom: 8px;
+    text-transform: uppercase;
+}
+.team_item p{
+    font-size: 16px;
+    font-weight: normal;
+    padding-bottom: 16px;
+    color: rgba(22, 23, 34, 0.704);
+}
+.team_item .circle{
+    height:152px ;
+    width:152px ;
+    margin: 0  auto;
+    border-radius: 100%;
+    background-color: #FFFFFF;
+}
+.team_item .circle img{
+    width: 100%;
+}
+.fa-twitter{
+    padding: 0 20px;
+}
+/* team part end */
+/* footer part start */
+#footer{
+    padding: 64px 110px;
+    background-color: #161722;
+}
+.footer_main{
+    display: flex;
+    justify-content: space-between;
+}
+.footer_txt{
+    width: 26%;
+}
+.footer_logo img{
+    width: 167px;
+    padding-bottom: 16px;
+}
+.footer_txt .footer_logo p{
+    color: #FFFFFF;
+    font-size: 12px;
+    font-weight: normal;
+    padding-bottom: 24px;
+}
+.footer_txt p{
+    color: #FFFFFF;
+    font-size: 12px;
+    font-weight: normal;
+    padding: 8px 0;
+}
+.footer_link{
+    width: 14%;
+}
+.footer_link h3{
+    font-size: 16px;
+    font-weight: normal;
+    color: #FFFFFF;
+    padding-bottom: 8px;
+    text-transform: uppercase;
+}
+.footer_link ul li a{
+    color: rgba(255, 255, 255, 0.784);
+    font-size: 12px;
+    font-weight: normal;
+    padding: 12px 0;
+    text-transform: uppercase;
+}
+.footer_social{
+    width: 14%;
+}
+.footer_social h3{
+    font-size: 16px;
+    font-weight: normal;
+    color: #FFFFFF;
+    padding-bottom: 20px;
+    text-transform: uppercase;
+}
+.footer_social .fa-twitter{
+    padding: 0 20px;
+}
+.footer_subscribe{
+    width: 44%;
+}
+.footer_subscribe h2{
+    font-size: 32px;
+    font-weight:bold ;
+    color: #FFFFFF;
+    text-transform: uppercase;
+    padding-bottom: 32px;
+}
+.footer_subscribe input{
+    height: 64px;
+    width: 512px;
+    border: 1px solid rgba(255, 255, 255, 0.152);
+    border-radius: 12px;
+    background-color: #161722;
+    padding-left: 20px;
+    font-size: 16px;
+    font-weight: normal;
+    color: #FFFFFF;
+}
+.footer_subscribe input::placeholder{
+    font-size: 16px;
+    font-weight: normal;
+    color: rgba(255, 255, 255, 0.8);
+}
+.footer_subscribe .search{
+    position: relative;
+}
+.footer_subscribe .btn a{
+    font-size: 16px;
+    font-weight: normal;
+    color:#1C1D28 ;
+    padding: 24px 64px;
+    background-color: #FFD2A4;
+    border-radius: 12px;
+    position: absolute;
+    top: -2;
+    right: 0;
+    text-transform: uppercase;
+}
+/* footer part end */

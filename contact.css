@@ -1,0 +1,274 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    font-family: "Roboto Condensed", serif;
+}
+a{
+    text-decoration: none;
+    display: inline-block;
+}
+ul{
+    list-style: none;
+}
+/* nav part start */
+nav{
+    height:80px ;
+    background-color: black;
+}
+.container{
+    width: 1200px;
+    margin: 0 auto;
+}
+.nav_main{
+    display: flex;
+    height: 80px;
+    align-items: center;
+}
+.nav_logo{
+    width: 20%;
+}
+.nav_menu{
+    width: 60%;
+}
+.nav_menu ul{
+    display: flex;
+}
+.nav_menu ul li a{
+    padding: 30px 24px;
+    font-size: 16px;
+    font-weight: normal;
+    color: rgba(255, 255, 255, 0.900);
+    text-transform: uppercase;
+}
+.btn{
+    width: 20%;
+    text-align: end;
+}
+.btn .nav_btn{
+    padding: 20px 48px;
+    background-color: #FFD2A4;
+    border-radius: 12px;
+    text-align: center;
+}
+.btn .nav_btn a{
+    font-size: 16px;
+    font-weight: normal;
+    color: #1C1D28;
+    text-transform: uppercase;
+}
+/* nav part end */
+
+/* banner part start */
+#banner{
+    background: url(../ass12/img/con_banner.png)no-repeat center / cover;
+    padding: 160px 0;
+}
+.banner_main{
+    width: 466px;
+}
+.banner_main h3{
+    font-size: 16px;
+    font-weight: normal;
+    color: #FFD2A4;
+    text-transform: uppercase;
+    padding-bottom: 16px;
+}
+.banner_main h2{
+    font-size: 48px;
+    font-weight: bold;
+    color: #FFFFFF;
+    text-transform: uppercase;
+}
+/* banner part end */
+
+/* form part start */
+#form{
+    padding: 128px 0;
+    background-color: #F5F2F0;
+}
+.contact_form_main{
+    display: flex;
+    align-items: center;
+    gap: 128px;
+}
+.contact_form{
+    width: 48%;
+}
+.contact_form h5{
+    font-size: 24px;
+    font-weight: bold;
+    color: #1E1B1B;
+    padding-bottom: 26px;
+    text-transform: uppercase;
+}
+.contact_form input{
+    width: 100%;
+    padding: 20px;
+    border: none;
+    margin: 6px 0;
+    font-size: 16px;
+    font-weight: normal;
+    font-family: "Roboto Condensed", serif;
+    color: #161722;
+    border-radius: 4px;
+}
+.contact_form input::placeholder{
+    color: #161722;
+}
+.contact_form textarea{
+    width: 100%;
+    padding: 24px 24px 72px 24px;
+    border: none;
+    margin: 6px 0;
+    font-size: 16px;
+    font-weight: normal;
+    font-family: "Roboto Condensed", serif;
+    border-radius: 4px;
+}
+.contact_form textarea::placeholder{
+    color: #161722;
+}
+.contact_form button{
+    width: 100%;
+    font-size: 16px;
+    font-weight: normal;
+    color: #1C1D28;
+    padding: 24px 0;
+    background-color: #FFD2A4;
+    border-radius: 12px;
+    border-color: #FFD2A4;
+    margin-top: 6px;
+    text-transform: uppercase;
+}
+.contact_address{
+    width: 40% ;
+}
+.contact_address_txt{
+    width: 300px;
+}
+.contact_address .contact_address_txt p{
+    font-size: 18px;
+    font-weight: normal;
+    color: rgba(30, 27, 27, 0.708);
+    padding-bottom: 8px;
+}
+.contact_address .contact_address_txt h5{
+    font-size: 24px;
+    font-weight: bold;
+    color: #161722;
+    padding-right: 49px;
+    padding-bottom: 32px;
+}
+.contact_address .contact_address_txt h4{
+    font-size: 24px;
+    font-weight: bold;
+    color: #161722;
+    padding: 8px 0;
+}
+.contact_address_txt .fa-twitter{
+    padding: 0 32px;
+}
+/* form part end */
+
+/* footer part start */
+#footer{
+    padding: 64px 110px;
+    background-color: #161722;
+}
+.footer_main{
+    display: flex;
+    justify-content: space-between;
+}
+.footer_txt{
+    width: 26%;
+}
+.footer_logo img{
+    width: 167px;
+    padding-bottom: 16px;
+}
+.footer_txt .footer_logo p{
+    color: #FFFFFF;
+    font-size: 12px;
+    font-weight: normal;
+    padding-bottom: 24px;
+}
+.footer_txt p{
+    color: #FFFFFF;
+    font-size: 12px;
+    font-weight: normal;
+    padding: 8px 0;
+}
+.footer_link{
+    width: 14%;
+}
+.footer_link h3{
+    font-size: 16px;
+    font-weight: normal;
+    color: #FFFFFF;
+    padding-bottom: 8px;
+    text-transform: uppercase;
+}
+.footer_link ul li a{
+    color: rgba(255, 255, 255, 0.784);
+    font-size: 12px;
+    font-weight: normal;
+    padding: 12px 0;
+    text-transform: uppercase;
+}
+.footer_social{
+    width: 14%;
+}
+.footer_social h3{
+    font-size: 16px;
+    font-weight: normal;
+    color: #FFFFFF;
+    padding-bottom: 20px;
+    text-transform: uppercase;
+}
+.footer_social .fa-twitter{
+    padding: 0 20px;
+}
+.footer_subscribe{
+    width: 44%;
+}
+.footer_subscribe h2{
+    font-size: 32px;
+    font-weight:bold ;
+    color: #FFFFFF;
+    text-transform: uppercase;
+    padding-bottom: 32px;
+}
+.footer_subscribe input{
+    height: 64px;
+    width: 512px;
+    border: 1px solid rgba(255, 255, 255, 0.152);
+    border-radius: 12px;
+    background-color: #161722;
+    padding-left: 20px;
+    font-size: 16px;
+    font-weight: normal;
+    color: #FFFFFF;
+}
+.footer_subscribe input::placeholder{
+    font-size: 16px;
+    font-weight: normal;
+    color: rgba(255, 255, 255, 0.8);
+}
+.footer_subscribe .search{
+    position: relative;
+}
+.footer_subscribe .btn a{
+    font-size: 16px;
+    font-weight: normal;
+    color:#1C1D28 ;
+    padding: 24px 64px;
+    background-color: #FFD2A4;
+    border-radius: 12px;
+    position: absolute;
+    top: -2;
+    right: 0;
+    text-transform: uppercase;
+}
+/* footer part end */

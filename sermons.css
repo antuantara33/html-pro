@@ -1,0 +1,388 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    font-family: "Roboto Condensed", serif;
+}
+a{
+    text-decoration: none;
+    display: inline-block;
+}
+ul{
+    list-style: none;
+}
+/* nav part start */
+nav{
+    height:80px ;
+    background-color: black;
+}
+.container{
+    width: 1200px;
+    margin: 0 auto;
+}
+.nav_main{
+    display: flex;
+    height: 80px;
+    align-items: center;
+}
+.nav_logo{
+    width: 20%;
+}
+.nav_menu{
+    width: 60%;
+}
+.nav_menu ul{
+    display: flex;
+}
+.nav_menu ul li a{
+    padding: 30px 24px;
+    font-size: 16px;
+    font-weight: normal;
+    color: rgba(255, 255, 255, 0.900);
+    text-transform: uppercase;
+}
+.btn{
+    width: 20%;
+    text-align: end;
+}
+.btn .nav_btn{
+    padding: 20px 48px;
+    background-color: #FFD2A4;
+    border-radius: 12px;
+    text-align: center;
+}
+.btn .nav_btn a{
+    font-size: 16px;
+    font-weight: normal;
+    color: #1C1D28;
+    text-transform: uppercase;
+}
+/* nav part end */
+
+/* banner part start */
+#banner{
+    background: url(../ass12/img/sermon_banner.png) no-repeat center / cover;
+}
+.banner_main{
+    padding: 160px 0;
+}
+.banner_main h3{
+    font-size: 16px;
+    font-weight: bold;
+    padding-bottom: 16px;
+    text-transform: uppercase;
+    color: #232536;
+}
+.banner_main h2{
+    font-size: 48px;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: #232536;
+}
+/* banner part end */
+
+/* sermon part start */
+#sermon{
+    padding: 128px 0;
+}
+.sermon_head{
+    text-align: center;
+}
+.sermon_head h3{
+    font-size: 16px;
+    font-weight: normal;
+    color: #161722;
+    padding-bottom: 16px;
+    text-transform: uppercase;
+}
+.sermon_head h2{
+    font-size: 48px;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: #161722;
+    padding: 0 250px 64px 250px;
+}
+.sermon_main{
+    display: flex;
+}
+.sermon_left{
+    width: 40%;
+    background-color: #FFF5EB;
+}
+
+.ser_body_head{
+    display: flex;
+    justify-content: space-between;
+    padding: 32px 32px 0 89px;
+}
+.event p{
+    font-size: 12px;
+    font-weight: bold;
+    background: linear-gradient(rgb(165, 78, 43),rgba(220, 152, 83, 0.999));
+    -webkit-background-clip:text;
+    -webkit-text-fill-color: transparent;
+    padding-top: 29px;
+    text-transform: uppercase;
+}
+.date h5{
+    font-size: 24px;
+    font-weight: bold;
+    color: #161722;
+}
+.date label{
+    font-size: 16px;
+    font-weight: normal;
+    color: #161722;
+}
+.ser_body_text{
+    padding: 12px 89px 61px 89px;
+}
+.ser_body_text h2{
+    font-size: 24px;
+    padding-right: 30px;
+    padding-bottom: 16px;
+    font-weight: bold;
+    color: #161722;
+}
+.ser_body_text p{
+    font-size: 16px;
+    font-weight: normal;
+    color: #161722;
+    padding-bottom: 32px;
+}
+.text_item {
+    display: flex;
+    justify-content: space-between;
+}
+
+.text_item .item_icon{
+    width: 10%;
+}
+.text_item .item_icon img{
+    width: 20px;
+}
+.text_item .item_text{
+    width: 86%;
+}
+.text_item .item_text p{
+    width: 194px;
+    font-size: 16px;
+    font-weight: normal;
+    color: #161722;
+    padding-bottom: 16px;
+}
+.ser_body_text a{
+    margin-top: 16px;
+    padding: 24px 64px;
+    background-color: #161722;
+    font-size: 16px;
+    font-weight: normal;
+    border-radius: 12px;
+    color: #FFD2A4;
+    text-transform: uppercase;
+}
+.sermon_right{
+    width: 60%;
+}
+.sermon_right img{
+    height: 100%;
+    width: 100%;
+}
+.sermon_more{
+    width: 100%;
+    padding-top: 48px;
+    text-align: end;
+}
+.sermon_more a{
+    font-size: 24px;
+    font-weight: normal;
+    color: #161722;
+    padding-right: 11px;
+}
+.sermon_more img{
+    width: 24px;
+}
+/* sermon part end */
+
+/* event part start */
+#event{
+    padding-bottom: 128px;
+}
+.event_head{
+    text-align: center;
+}
+.event_head h2{
+    font-size: 48px;
+    font-weight: bold;
+    color: #161722;
+    padding-bottom: 64px;
+}
+.event_main{
+    display: flex;
+    justify-content: space-between;
+    gap: 24px;
+}
+.event_body{
+    width: 24%;
+    background-color: #FFF5EB;
+    position: relative;
+}
+.event_body::after{
+    content: "";
+    position: absolute;
+    height: 16px;
+    width: 100%;
+    bottom: 0;
+    left: 0;
+    background-color: #FFD0A0;
+    opacity: 0;
+}
+.event_body:hover.event_body::after{
+    opacity: 1;
+}
+
+.body_item .date{
+    text-align: end;
+    padding-top: 24px;
+    padding-right: 26px;
+}
+.date h5{
+    font-size: 24px;
+    font-weight: bold;
+    color: #161722;
+}
+.date label{
+    font-size: 16px;
+    font-weight: normal;
+    color: #161722;
+}
+.item_body_text{
+    padding: 0 28px 80px 28px;
+}
+.item_body_text .event p{
+    padding-top: 10px;
+    padding-bottom: 16px;
+    font-size: 12px;
+    font-weight: bold;
+    background: linear-gradient(rgb(165, 78, 43),rgb(220, 152, 83));
+    -webkit-background-clip:text;
+    -webkit-text-fill-color: transparent;
+    text-transform: uppercase;
+}
+.item_body_text h2{
+    font-size: 22px;
+    padding-bottom: 16px;
+    font-weight: bold;
+    color: #161722;
+    text-transform: uppercase;
+}
+.item_body_text p{
+    width: 226px;
+    font-size: 16px;
+    font-weight: normal;
+    color: #161722;
+    padding-bottom: 32px;
+}
+/* event part end */
+
+/* footer part start */
+#footer{
+    padding: 64px 110px;
+    background-color: #161722;
+}
+.footer_main{
+    display: flex;
+    justify-content: space-between;
+}
+.footer_txt{
+    width: 26%;
+}
+.footer_logo img{
+    width: 167px;
+    padding-bottom: 16px;
+}
+.footer_txt .footer_logo p{
+    color: #FFFFFF;
+    font-size: 12px;
+    font-weight: normal;
+    padding-bottom: 24px;
+}
+.footer_txt p{
+    color: #FFFFFF;
+    font-size: 12px;
+    font-weight: normal;
+    padding: 8px 0;
+}
+.footer_link{
+    width: 14%;
+}
+.footer_link h3{
+    font-size: 16px;
+    font-weight: normal;
+    color: #FFFFFF;
+    padding-bottom: 8px;
+    text-transform: uppercase;
+}
+.footer_link ul li a{
+    color: rgba(255, 255, 255, 0.784);
+    font-size: 12px;
+    font-weight: normal;
+    padding: 12px 0;
+    text-transform: uppercase;
+}
+.footer_social{
+    width: 14%;
+}
+.footer_social h3{
+    font-size: 16px;
+    font-weight: normal;
+    color: #FFFFFF;
+    padding-bottom: 20px;
+    text-transform: uppercase;
+}
+.footer_social .fa-twitter{
+    padding: 0 20px;
+}
+.footer_subscribe{
+    width: 44%;
+}
+.footer_subscribe h2{
+    font-size: 32px;
+    font-weight:bold ;
+    color: #FFFFFF;
+    text-transform: uppercase;
+    padding-bottom: 32px;
+}
+.footer_subscribe input{
+    height: 64px;
+    width: 512px;
+    border: 1px solid rgba(255, 255, 255, 0.152);
+    border-radius: 12px;
+    background-color: #161722;
+    padding-left: 20px;
+    font-size: 16px;
+    font-weight: normal;
+    color: #FFFFFF;
+}
+.footer_subscribe input::placeholder{
+    font-size: 16px;
+    font-weight: normal;
+    color: rgba(255, 255, 255, 0.8);
+}
+.footer_subscribe .search{
+    position: relative;
+}
+.footer_subscribe .btn a{
+    font-size: 16px;
+    font-weight: normal;
+    color:#1C1D28 ;
+    padding: 24px 64px;
+    background-color: #FFD2A4;
+    border-radius: 12px;
+    position: absolute;
+    top: -3px;
+    right: 0;
+    text-transform: uppercase;
+}
+/* footer part end */
